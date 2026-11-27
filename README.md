@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**YK-CD/YK-CD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# `moxxie`
 
-Here are some ideas to get you started:
+**building things with code and ai.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`python` · `termux` · `git` · `opencode`
+
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=YK-CD&color=555555&style=flat)
+
+</div>
+
+---
+
+### about me
+
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Moxxie"
+        self.focus = ["AI", "Android", "Automation"]
+        self.tools = ["Python", "Termux", "Git", "OpenCode"]
+        self.current_project = "Capri Mobile"
+        self.status = "building and learning"
