@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&style=flat-square&color=303030&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=yk-cd&style=flat-square&color=303030&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -11,12 +11,12 @@
 <tr>
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/SEU_USUARIO.png" width="220" />
+<img src="https://github.com/yk-cd.png?size=400" width="220" alt="GitHub avatar" />
 
 </td>
 <td width="65%" valign="middle">
 
-### `moxxie@github`
+### `YK-CD@github`
 
 ```text
 ------------------------------
@@ -61,19 +61,11 @@
 
 ### `FEATURED PROJECT`
 
-<table>
-<tr>
-<td>
-
-**[Capri Mobile](https://github.com/SEU_USUARIO/Capri-Mobile)**
+**[Capri Mobile](https://github.com/YK-CD/Capri-Mobile)**
 
 An AI assistant project for Android.
 
 `AI` `Android` `Development`
-
-</td>
-</tr>
-</table>
 
 ---
 
